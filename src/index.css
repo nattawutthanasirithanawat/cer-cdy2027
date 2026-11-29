@@ -41,32 +41,30 @@
 }
 
 @theme {
-  --font-sans: "LINE Seed Sans TH", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "LINE Seed Sans TH", sans-serif;
 }
 
 @layer base {
-  html {
-    font-family: "LINE Seed Sans TH", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  html,
+  body {
+    font-family: "LINE Seed Sans TH", sans-serif !important;
+    font-weight: 400;
     scroll-behavior: smooth;
     background-color: #faf8f1;
     color: #16302a;
-  }
-
-  body {
     margin: 0;
-    font-family: "LINE Seed Sans TH", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-weight: 400;
-    background-color: #faf8f1;
-    color: #16302a;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
   }
 
+  *,
+  *::before,
+  *::after,
   input,
   button,
   select,
   textarea {
-    font-family: inherit;
+    font-family: "LINE Seed Sans TH", sans-serif !important;
   }
 
   @media (prefers-reduced-motion: reduce) {
